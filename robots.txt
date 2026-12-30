@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://followerbitstart53.github.io/red-dead-redemption-2-trainer/sitemap.xml
